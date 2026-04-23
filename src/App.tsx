@@ -1,21 +1,37 @@
-import { Button } from "@/components/ui/button"
+import { Hero } from "@/components/sections/Hero";
+import { TerminalIntro } from "@/components/sections/TerminalIntro";
+import { StatusCard } from "@/components/sections/StatusCard";
+import { Stats } from "@/components/sections/Stats";
+import { Companies } from "@/components/sections/Companies";
+import { About } from "@/components/sections/About";
+import { Experience } from "@/components/sections/Experience";
+import { Skills } from "@/components/sections/Skills";
+import { Projects } from "@/components/sections/Projects";
+import { Contact } from "@/components/sections/Contact";
+import { Footer } from "@/components/layout/Footer";
+import { Navbar } from "@/components/layout/Navbar";
+import { AmbientBackground } from "@/components/layout/AmbientBackground";
+import { Toaster } from "@/components/ui/sonner";
 
-export function App() {
+export default function App() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
-    </div>
-  )
+    <>
+      <AmbientBackground />
+      <Navbar />
+      <main className="relative z-10">
+        <Hero />
+        <TerminalIntro />
+        <StatusCard />
+        <Stats />
+        <Companies />
+        <About />
+        <Experience />
+        <Skills />
+        <Projects />
+        <Contact />
+      </main>
+      <Footer />
+      <Toaster theme="dark" position="bottom-right" />
+    </>
+  );
 }
-
-export default App
