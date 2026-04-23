@@ -1,16 +1,25 @@
 import { motion } from "motion/react";
 import { useMousePosition } from "@/hooks/useMousePosition";
+import { useIsMobile } from "@/hooks/useIsMobile";
 
 export function PhotoBlob({ src = "/me.jpeg", alt = "Noel" }: { src?: string; alt?: string }) {
   const { x, y } = useMousePosition();
+  const isMobile = useIsMobile();
+
+  const parallaxX = isMobile ? 0 : x * 10;
+  const parallaxY = isMobile ? 0 : y * 10;
+
   return (
     <motion.div
       className="relative mx-auto aspect-square w-[260px] p-[5px] shadow-[0_30px_80px_-10px_rgba(196,113,237,0.5),0_0_60px_rgba(110,231,255,0.2)] md:w-[290px]"
       style={{
         background: "linear-gradient(135deg, #ff5ea8, #c471ed 40%, #6ee7ff 80%, #06d6a0)",
-        animation: "wave-roll 13s ease-in-out infinite, blob-float 9s ease-in-out infinite",
+        animation: isMobile
+          ? "wave-roll 16s ease-in-out infinite"
+          : "wave-roll 13s ease-in-out infinite, blob-float 9s ease-in-out infinite",
+        willChange: "transform, border-radius",
       }}
-      animate={{ x: x * 10, y: y * 10 }}
+      animate={{ x: parallaxX, y: parallaxY }}
       transition={{ type: "spring", stiffness: 50, damping: 20 }}
     >
       <div

@@ -5,6 +5,9 @@ import "lenis/dist/lenis.css";
 export function LenisProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // On touch devices let the browser handle native scroll momentum —
+    // Lenis + touch was causing jank / blank first paint on some mobiles.
+    if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
 
     const lenis = new Lenis({
       duration: 1.8,
