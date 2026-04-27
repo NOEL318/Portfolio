@@ -23,7 +23,7 @@ export function TerminalIntro() {
             key={i}
             initial={{ opacity: 0, y: 4 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, margin: "-50px" }}
+            viewport={{ once: true, margin: "-50px" }}
             transition={{ delay: i * 0.4, duration: 0.3 }}
           >
             <div style={{ color: "var(--terminal-prompt)" }}>

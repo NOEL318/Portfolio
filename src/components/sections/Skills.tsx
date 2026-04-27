@@ -36,7 +36,7 @@ export function Skills() {
           variants={categoryContainer}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: false, margin: "-80px" }}
+          viewport={{ once: true, margin: "-80px" }}
           className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-4"
         >
           {skillsMeta.map((cat, i) => {
@@ -74,7 +74,7 @@ export function Skills() {
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ delay: 0.6 }}
           className="mt-8 text-center font-mono text-[11px] text-[var(--text-muted)]"
         >

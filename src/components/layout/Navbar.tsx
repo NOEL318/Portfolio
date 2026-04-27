@@ -25,11 +25,11 @@ export function Navbar() {
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-      className="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-4 transition-[background,backdrop-filter,border-color] duration-300 md:px-10"
+      className="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-4 transition-[background,border-color] duration-300 md:px-10"
       style={{
-        background: scrolled ? "color-mix(in oklab, var(--canvas) 78%, transparent)" : "transparent",
-        backdropFilter: scrolled ? "blur(14px) saturate(140%)" : "none",
-        WebkitBackdropFilter: scrolled ? "blur(14px) saturate(140%)" : "none",
+        background: scrolled ? "color-mix(in oklab, var(--canvas) 86%, transparent)" : "transparent",
+        backdropFilter: scrolled ? "blur(8px)" : "none",
+        WebkitBackdropFilter: scrolled ? "blur(8px)" : "none",
         borderBottom: scrolled ? "1px solid var(--border-subtle)" : "1px solid transparent",
       }}
     >

@@ -19,7 +19,7 @@ export function Stats() {
         variants={container}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, margin: "-80px" }}
+        viewport={{ once: true, margin: "-80px" }}
         className="mx-auto grid max-w-5xl grid-cols-2 gap-8 md:grid-cols-4 md:gap-4"
       >
         {t.stats.map((stat) => (

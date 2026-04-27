@@ -8,7 +8,7 @@ export function StatusCard() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, margin: "-60px" }}
+        viewport={{ once: true, margin: "-60px" }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className="mx-auto flex max-w-3xl items-center gap-4 rounded-2xl border border-[var(--color-accent-green)]/25 bg-gradient-to-br from-[var(--color-accent-green)]/10 to-[var(--color-accent-cyan)]/5 p-5 md:p-6"
       >

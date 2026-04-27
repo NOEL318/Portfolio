@@ -39,7 +39,7 @@ export function About() {
           className="relative min-h-[480px]"
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: false, margin: "-120px" }}
+          viewport={{ once: true, margin: "-120px" }}
           transition={{ type: "spring", stiffness: 120, damping: 20 }}
         >
           <MiniBubble size={58} top="6%"  left="14%"  colorFrom="#ffcacd" colorMid="#ff5ea8" colorTo="#c2185b" variant="a" delay={0} />
@@ -56,7 +56,7 @@ export function About() {
           </div>
         </motion.div>
 
-        <motion.div variants={textContainer} initial="hidden" whileInView="show" viewport={{ once: false, margin: "-80px" }}>
+        <motion.div variants={textContainer} initial="hidden" whileInView="show" viewport={{ once: true, margin: "-80px" }}>
           <motion.div variants={textItem} className="mb-4 inline-flex rounded-full border border-[var(--text-accent-cyan)]/30 bg-[var(--text-accent-cyan)]/10 px-3 py-1">
             <MonoLabel>{t.about.label}</MonoLabel>
           </motion.div>

@@ -20,7 +20,7 @@ export function Footer() {
       variants={container}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: false, margin: "-40px" }}
+      viewport={{ once: true, margin: "-40px" }}
       className="relative z-10 border-t px-4 py-10 md:py-14"
       style={{ background: "var(--footer-bg)", borderColor: "var(--border-default)" }}
     >

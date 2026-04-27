@@ -23,7 +23,7 @@ export function ContactTerminal() {
       variants={container}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: false, margin: "-60px" }}
+      viewport={{ once: true, margin: "-60px" }}
       className="rounded-2xl border p-5 font-mono text-xs leading-[1.9] md:p-6"
       style={{ background: "var(--terminal-bg)", borderColor: "var(--terminal-border)" }}
     >

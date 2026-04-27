@@ -19,7 +19,7 @@ export function Contact() {
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, margin: "-80px" }}
+            viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.5 }}
             className="mb-5 inline-flex rounded-full border border-[var(--text-accent-cyan)]/30 bg-[var(--text-accent-cyan)]/10 px-3.5 py-1.5"
           >
@@ -29,7 +29,7 @@ export function Contact() {
             id="contact-heading"
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, margin: "-80px" }}
+            viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="text-5xl font-black leading-[0.9] tracking-[-0.04em] text-[var(--text-primary)] md:text-7xl lg:text-[80px]"
           >
@@ -38,7 +38,7 @@ export function Contact() {
           <motion.h2
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, margin: "-80px" }}
+            viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="mt-1 text-5xl font-black leading-[0.9] tracking-[-0.04em] md:text-7xl lg:text-[80px]"
           >
@@ -47,7 +47,7 @@ export function Contact() {
           <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
-            viewport={{ once: false, margin: "-60px" }}
+            viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.6, delay: 0.4 }}
             className="mx-auto mt-5 max-w-lg text-sm text-[var(--text-muted)] md:text-base"
           >
@@ -58,7 +58,7 @@ export function Contact() {
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, margin: "-60px" }}
+          viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.7, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
           className="mt-12 grid gap-6 md:grid-cols-2"
         >

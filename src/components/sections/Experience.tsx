@@ -38,7 +38,7 @@ export function Experience() {
             className="absolute left-[7px] top-2 bottom-2 w-0.5 bg-gradient-to-b from-[#ff5ea8] via-[#c471ed] to-[#6ee7ff]"
             initial={{ scaleY: 0, transformOrigin: "top" }}
             whileInView={{ scaleY: 1 }}
-            viewport={{ once: false, margin: "-80px" }}
+            viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
           />
 
@@ -52,14 +52,14 @@ export function Experience() {
                   variants={roleContainer}
                   initial="hidden"
                   whileInView="show"
-                  viewport={{ once: false, margin: "-80px" }}
+                  viewport={{ once: true, margin: "-80px" }}
                 >
                   <motion.span
                     className="absolute left-0 top-1.5 h-4 w-4 rounded-full"
                     style={{ background: colorMap[role.color], boxShadow: `0 0 15px ${colorMap[role.color]}` }}
                     initial={{ scale: 0 }}
                     whileInView={{ scale: [0, 1.4, 1] }}
-                    viewport={{ once: false, margin: "-80px" }}
+                    viewport={{ once: true, margin: "-80px" }}
                     transition={{ delay: 0.2 + i * 0.3, duration: 0.6 }}
                   />
 

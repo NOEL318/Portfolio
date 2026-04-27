@@ -22,7 +22,7 @@ export function Projects() {
           variants={grid}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: false, margin: "-80px" }}
+          viewport={{ once: true, margin: "-80px" }}
           className="mt-12 grid gap-3 md:grid-cols-4 md:auto-rows-[160px]"
         >
           {projectsMeta.map((p, i) => (
@@ -36,7 +36,7 @@ export function Projects() {
           <motion.a
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, margin: "-60px" }}
+            viewport={{ once: true, margin: "-60px" }}
             transition={{ delay: 0.4, duration: 0.6 }}
             whileHover={{ scale: 1.01 }}
             href="https://github.com/NOEL318"
