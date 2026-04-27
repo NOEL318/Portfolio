@@ -105,7 +105,7 @@ export const es: Dict = {
   },
   status: {
     label: "CONSTRUYENDO AHORA",
-    title: "AI chatbot con embeddings + MongoDB Vector Search",
+    title: "AI agent con embeddings + MongoDB Vector Search",
     subtitle: "@ Accurate Media · 2025",
   },
   stats: [
@@ -130,11 +130,10 @@ export const es: Dict = {
       {
         title: "IT Leader & Chief Software Architect",
         points: [
-          "Chatbots con IA usando MongoDB Vector Search y embeddings.",
+          "Agentes de IA usando MongoDB Vector Search y embeddings.",
           "Microservicios descentralizados (Spring Boot + Python).",
-          "Docker Swarm · Docker Compose · VPS · CI/CD con GitHub Actions.",
+          "Docker Swarm · Docker Compose · CI/CD con GitHub Actions.",
           "Frontend React + Tailwind + shadcn/ui.",
-          "Automatización de Apollo.io para ingesta de datos.",
         ],
       },
       {
@@ -248,7 +247,7 @@ export const en: Dict = {
   },
   status: {
     label: "NOW BUILDING",
-    title: "AI chatbot with embeddings + MongoDB Vector Search",
+    title: "AI agents with embeddings + MongoDB Vector Search",
     subtitle: "@ Accurate Media · 2025",
   },
   stats: [
@@ -273,11 +272,10 @@ export const en: Dict = {
       {
         title: "IT Leader & Chief Software Architect",
         points: [
-          "AI chatbots with MongoDB Vector Search and embeddings.",
+          "AI agents with MongoDB Vector Search and embeddings.",
           "Decentralized microservices (Spring Boot + Python).",
           "Docker Swarm · Docker Compose · VPS · CI/CD with GitHub Actions.",
-          "React + Tailwind + shadcn/ui frontends.",
-          "Apollo.io automation for data ingestion.",
+          "React + Tailwind + shadcn/ui frontends."
         ],
       },
       {

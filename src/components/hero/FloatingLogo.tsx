@@ -10,7 +10,11 @@ export function FloatingLogo({ logo, parallaxStrength = 12 }: { logo: TechLogo; 
   const reduced = useReducedMotion();
   const { theme } = useTheme();
   const svgUrl = `https://cdn.jsdelivr.net/npm/simple-icons@13/icons/${logo.slug}.svg`;
-  const iconSize = Math.round(logo.size * 0.5);
+  const size = isMobile && logo.mobileSize ? logo.mobileSize : logo.size;
+  const top = isMobile && logo.mobileTop ? logo.mobileTop : logo.top;
+  const left = isMobile && (logo.mobileLeft || logo.mobileRight) ? logo.mobileLeft : logo.left;
+  const right = isMobile && (logo.mobileLeft || logo.mobileRight) ? logo.mobileRight : logo.right;
+  const iconSize = Math.round(size * 0.5);
 
   const resolvedColor = logo.themed
     ? theme === "dark" ? "#ffffff" : "#181717"
@@ -24,11 +28,11 @@ export function FloatingLogo({ logo, parallaxStrength = 12 }: { logo: TechLogo; 
     <motion.div
       className="absolute flex items-center justify-center rounded-2xl"
       style={{
-        top: logo.top,
-        left: logo.left,
-        right: logo.right,
-        width: logo.size,
-        height: logo.size,
+        top,
+        left,
+        right,
+        width: size,
+        height: size,
         background: `radial-gradient(circle at 30% 30%, ${resolvedColor}26, var(--surface))`,
         border: `1px solid ${resolvedColor}55`,
         boxShadow: heavy

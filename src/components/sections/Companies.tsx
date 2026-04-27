@@ -3,9 +3,9 @@ import { MonoLabel } from "@/components/common/MonoLabel";
 import { useT } from "@/i18n/LanguageContext";
 
 const companies = [
-  { name: "Accurate.Media",  node: (<>Accurate<span className="text-[var(--text-accent-pink)]">.</span>Media</>), cls: "text-xl font-extrabold tracking-tight text-[var(--text-primary)] md:text-2xl" },
+  { name: "Accurate.Media",  node: (<>Accurate<span className="text-[var(--text-accent-pink)]"></span>Media</>), cls: "text-xl font-extrabold tracking-tight text-[var(--text-primary)] md:text-2xl" },
   { name: "Banco Azteca",    node: "Banco Azteca",  cls: "font-serif text-xl italic font-black text-[var(--text-primary)] md:text-2xl" },
-  { name: "UDLAP",           node: (<>UDLAP <span className="text-[var(--text-accent-cyan)]">◆</span></>), cls: "text-xl font-extrabold text-[var(--text-primary)] md:text-2xl" },
+  { name: "UDLAP",           node: (<>UDLAP<span className="text-[var(--text-accent-cyan)]">◆</span></>), cls: "text-xl font-extrabold text-[var(--text-primary)] md:text-2xl" },
   { name: "Grupo Salinas",   node: "Grupo Salinas", cls: "font-mono text-xl font-bold text-[var(--text-primary)] md:text-2xl" },
 ];
 
